@@ -1,0 +1,83 @@
+[
+  {
+    "full_name": "Super Administrator",
+    "email": "superadmin@streetfix.gov",
+    "phone": "+1-800-555-0100",
+    "role": "SUPER_ADMIN",
+    "locality": "Metropolitan Secretariat",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$VKPHviic5mltjLge$293ee2caced1265bc53409bea2d76e4799efad1d848d2b54b27b0ba8e907318dab9839ba46f2890fc51a9bf93720d004ea2ebd5fc7401df224d300e03ea9c8ae",
+    "created_at": "2026-09-02 12:28:40.793742",
+    "_id": "users_1_3a242914"
+  },
+  {
+    "full_name": "District Admin Officer",
+    "email": "admin@streetfix.gov",
+    "phone": "+1-800-555-0101",
+    "role": "ADMIN",
+    "locality": "Central Civic Command",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$RLAO8ENvhvcEW1m8$2ec2e118e9c54a18fd5a15f3e897c7599c6ebb6528bde8512d626cc708c4a232eb9e69dd4be977d3bfd6afc2fb0ac82927845945d0c8e353655fcc04d8bcf924",
+    "created_at": "2026-09-17 12:28:40.917970",
+    "_id": "users_2_0603727f"
+  },
+  {
+    "full_name": "Marcus Vance (Roads Dept)",
+    "email": "roads.officer@streetfix.gov",
+    "phone": "+1-800-555-0102",
+    "role": "MUNICIPAL_AUTHORITY",
+    "department_id": "departments_1_e2d1443d",
+    "department_name": "Roads & Highway Maintenance",
+    "locality": "Municipal Zone 4",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$mMXZ4Ito0gGt0ObA$654876e2abcaa6d67e2b7b4922ad2eb9c5a8d7b52900ce078de635126ef023b1c0f873fe4d030ee25227bad32b09286cdc6977af0517d6295bed7c7eb416ec86",
+    "created_at": "2026-10-02 12:28:41.022507",
+    "_id": "users_3_894dc0f5"
+  },
+  {
+    "full_name": "Elena Rostova (Sanitation)",
+    "email": "sanitation.officer@streetfix.gov",
+    "phone": "+1-800-555-0103",
+    "role": "MUNICIPAL_AUTHORITY",
+    "department_id": "departments_4_075042c2",
+    "department_name": "Solid Waste & Sanitation",
+    "locality": "Municipal Zone 2",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$FFPmE5iFKCNaZcRN$1190aae9fb8d2481a2b5cd943b97ef7ef96e9bfc1d2574696c9be7165099f333cd5e984d59e140d61b19b8f216b8e55208d4d81b3eaa5eaa0af9f05bd581c975",
+    "created_at": "2026-10-02 12:28:41.175829",
+    "_id": "users_4_b9260e00"
+  },
+  {
+    "full_name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1-555-0199",
+    "role": "RESIDENT",
+    "locality": "Koramangala / Downtown",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$Ft0n9zmEAluKMFSE$ecc964714869898662149c0d20eb392e104f59f306be427da593a618acc73de0b54f37d1e7dc1f59d4d0fed12c787c6b2aeb39d9487657ec029cb2f470f891e4",
+    "created_at": "2026-10-12 12:28:41.291847",
+    "_id": "users_5_85733592"
+  },
+  {
+    "full_name": "Sarah Smith",
+    "email": "sarah.smith@example.com",
+    "phone": "+1-555-0198",
+    "role": "RESIDENT",
+    "locality": "Indiranagar / Metro Hub",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$0E3n1NICBg7a0vxF$767577935d54a17681b560b1435c03e5dcce60425a18d40b98cccd5b7b34a87c708af0d4c09d535d20550d194fece00c809f2bf8ce003d38c451bbf044459c9d",
+    "created_at": "2026-10-17 12:28:41.464414",
+    "_id": "users_6_c9ede682"
+  },
+  {
+    "full_name": "Raj Patel",
+    "email": "raj.patel@example.com",
+    "phone": "+1-555-0197",
+    "role": "RESIDENT",
+    "locality": "Whitefield / Tech Park",
+    "is_active": true,
+    "password_hash": "scrypt:32768:8:1$gpI0gHpBCUrdKwSx$daeb0ca431a5eb7c451fa79563791dee00e41ff6065a999ec9ff562649c36180684e083ca5b26f95c1a8a988fb1393252571d39cd6ffac9e0505e0fb296322c4",
+    "created_at": "2026-10-22 12:28:41.619338",
+    "_id": "users_7_e1b6b353"
+  }
+]

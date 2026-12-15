@@ -1,0 +1,312 @@
+[
+  {
+    "user_id": "users_5_85733592",
+    "title": "Issue Resolved! \ud83c\udf89",
+    "message": "Great news! Your issue STF-2026-0004 ('Large garbage heap cleared') has been resolved by Solid Waste & Sanitation department.",
+    "issue_id": "STF-2026-0004",
+    "type": "STATUS_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 06:28:41.817859",
+    "_id": "notifications_1_bb1baf82"
+  },
+  {
+    "user_id": "users_5_85733592",
+    "title": "Issue Escalated to Municipal Corporation",
+    "message": "Your issue STF-2026-0001 has been escalated to Roads & Highway Maintenance.",
+    "issue_id": "STF-2026-0001",
+    "type": "STATUS_ESCALATED",
+    "is_read": false,
+    "created_at": "2026-10-30 12:28:41.817859",
+    "_id": "notifications_2_810457f4"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "title": "Escalation Threshold Reached!",
+    "message": "Issue STF-2026-0001 ('Severe Pothole causing traffic disruption') reached 12 crowd confirmations! Priority escalation recommended.",
+    "issue_id": "STF-2026-0001",
+    "type": "THRESHOLD_ALERT",
+    "is_read": false,
+    "created_at": "2026-10-30 12:28:41.817859",
+    "_id": "notifications_3_d3ae2423"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Submitted Successfully",
+    "message": "Your issue 'Damaged Footpath Slab Near Metro Pillar' has been registered as STF-2026-0006. Our team will review it shortly.",
+    "issue_id": "STF-2026-0006",
+    "type": "ISSUE_SUBMITTED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:37.716860",
+    "_id": "notifications_4_e86bb755"
+  },
+  {
+    "user_id": "users_1_3a242914",
+    "title": "New Issue Reported",
+    "message": "New report STF-2026-0006: 'Damaged Footpath Slab Near Metro Pillar' in Indiranagar awaits verification.",
+    "issue_id": "STF-2026-0006",
+    "type": "NEW_REPORT",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:37.734528",
+    "_id": "notifications_5_f242bf0e"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "title": "New Issue Reported",
+    "message": "New report STF-2026-0006: 'Damaged Footpath Slab Near Metro Pillar' in Indiranagar awaits verification.",
+    "issue_id": "STF-2026-0006",
+    "type": "NEW_REPORT",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:37.774688",
+    "_id": "notifications_6_87d89683"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "New Crowd Confirmation",
+    "message": "Another resident confirmed your issue 'Damaged Footpath Slab Near Metro Pillar'. Total confirmations: 1.",
+    "issue_id": "STF-2026-0006",
+    "type": "ISSUE_CONFIRMED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.027668",
+    "_id": "notifications_7_ffec4a6b"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Verified!",
+    "message": "Your reported issue STF-2026-0006 has been officially verified by administrators.",
+    "issue_id": "STF-2026-0006",
+    "type": "STATUS_VERIFIED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.190657",
+    "_id": "notifications_8_595c5e4a"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "title": "New Complaint Escalated",
+    "message": "Issue STF-2026-0006 ('Damaged Footpath Slab Near Metro Pillar') has been escalated to Roads & Highway Maintenance. Priority: HIGH.",
+    "issue_id": "STF-2026-0006",
+    "type": "MUNICIPAL_ASSIGNMENT",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.278391",
+    "_id": "notifications_9_cf11f5e3"
+  },
+  {
+    "user_id": "users_4_b9260e00",
+    "title": "New Complaint Escalated",
+    "message": "Issue STF-2026-0006 ('Damaged Footpath Slab Near Metro Pillar') has been escalated to Roads & Highway Maintenance. Priority: HIGH.",
+    "issue_id": "STF-2026-0006",
+    "type": "MUNICIPAL_ASSIGNMENT",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.303532",
+    "_id": "notifications_10_95a29028"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Escalated to Municipal Corporation",
+    "message": "Your issue STF-2026-0006 has been escalated to Roads & Highway Maintenance for repair.",
+    "issue_id": "STF-2026-0006",
+    "type": "STATUS_ESCALATED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.329151",
+    "_id": "notifications_11_f9badea6"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Complaint Acknowledged",
+    "message": "Municipal authorities have acknowledged your complaint STF-2026-0006 and queued it for action.",
+    "issue_id": "STF-2026-0006",
+    "type": "STATUS_ACKNOWLEDGED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.554628",
+    "_id": "notifications_12_27dc839d"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Work In Progress",
+    "message": "Repairs have commenced for STF-2026-0006. Assigned team: Metro Pavement Services Ltd.",
+    "issue_id": "STF-2026-0006",
+    "type": "STATUS_IN_PROGRESS",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.646698",
+    "_id": "notifications_13_a280b6a9"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Resolved! \ud83c\udf89",
+    "message": "Great news! Your issue STF-2026-0006 ('Damaged Footpath Slab Near Metro Pillar') has been resolved. Evidence photos have been uploaded for your review.",
+    "issue_id": "STF-2026-0006",
+    "type": "STATUS_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.736830",
+    "_id": "notifications_14_ce8b0292"
+  },
+  {
+    "user_id": "users_5_85733592",
+    "title": "Confirmed Issue Resolved! \ud83c\udf89",
+    "message": "The issue STF-2026-0006 you confirmed has been resolved by municipal authorities.",
+    "issue_id": "STF-2026-0006",
+    "type": "STATUS_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.768740",
+    "_id": "notifications_15_1fba13db"
+  },
+  {
+    "user_id": "users_1_3a242914",
+    "title": "Issue Resolved by Municipal Department",
+    "message": "Marcus Vance (Roads Dept) marked STF-2026-0006 as RESOLVED.",
+    "issue_id": "STF-2026-0006",
+    "type": "ISSUE_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.793703",
+    "_id": "notifications_16_05056a6d"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "title": "Issue Resolved by Municipal Department",
+    "message": "Marcus Vance (Roads Dept) marked STF-2026-0006 as RESOLVED.",
+    "issue_id": "STF-2026-0006",
+    "type": "ISSUE_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 12:29:38.830140",
+    "_id": "notifications_17_819cef85"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Submitted Successfully",
+    "message": "Your issue 'Damaged Footpath Slab Near Metro Pillar' has been registered as STF-2026-0007. Our team will review it shortly.",
+    "issue_id": "STF-2026-0007",
+    "type": "ISSUE_SUBMITTED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:03.848683",
+    "_id": "notifications_18_64bbecdb"
+  },
+  {
+    "user_id": "users_1_3a242914",
+    "title": "New Issue Reported",
+    "message": "New report STF-2026-0007: 'Damaged Footpath Slab Near Metro Pillar' in Indiranagar awaits verification.",
+    "issue_id": "STF-2026-0007",
+    "type": "NEW_REPORT",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:03.883678",
+    "_id": "notifications_19_bfafff80"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "title": "New Issue Reported",
+    "message": "New report STF-2026-0007: 'Damaged Footpath Slab Near Metro Pillar' in Indiranagar awaits verification.",
+    "issue_id": "STF-2026-0007",
+    "type": "NEW_REPORT",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:03.908161",
+    "_id": "notifications_20_18364246"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "New Crowd Confirmation",
+    "message": "Another resident confirmed your issue 'Damaged Footpath Slab Near Metro Pillar'. Total confirmations: 1.",
+    "issue_id": "STF-2026-0007",
+    "type": "ISSUE_CONFIRMED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:04.347075",
+    "_id": "notifications_21_ef66c309"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Verified!",
+    "message": "Your reported issue STF-2026-0007 has been officially verified by administrators.",
+    "issue_id": "STF-2026-0007",
+    "type": "STATUS_VERIFIED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:04.550327",
+    "_id": "notifications_22_174576b7"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "title": "New Complaint Escalated",
+    "message": "Issue STF-2026-0007 ('Damaged Footpath Slab Near Metro Pillar') has been escalated to Roads & Highway Maintenance. Priority: HIGH.",
+    "issue_id": "STF-2026-0007",
+    "type": "MUNICIPAL_ASSIGNMENT",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:04.684522",
+    "_id": "notifications_23_4fe94a39"
+  },
+  {
+    "user_id": "users_4_b9260e00",
+    "title": "New Complaint Escalated",
+    "message": "Issue STF-2026-0007 ('Damaged Footpath Slab Near Metro Pillar') has been escalated to Roads & Highway Maintenance. Priority: HIGH.",
+    "issue_id": "STF-2026-0007",
+    "type": "MUNICIPAL_ASSIGNMENT",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:04.711426",
+    "_id": "notifications_24_5f2903a0"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Escalated to Municipal Corporation",
+    "message": "Your issue STF-2026-0007 has been escalated to Roads & Highway Maintenance for repair.",
+    "issue_id": "STF-2026-0007",
+    "type": "STATUS_ESCALATED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:04.752555",
+    "_id": "notifications_25_a94cc896"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Complaint Acknowledged",
+    "message": "Municipal authorities have acknowledged your complaint STF-2026-0007 and queued it for action.",
+    "issue_id": "STF-2026-0007",
+    "type": "STATUS_ACKNOWLEDGED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:04.996490",
+    "_id": "notifications_26_daeb6592"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Work In Progress",
+    "message": "Repairs have commenced for STF-2026-0007. Assigned team: Metro Pavement Services Ltd.",
+    "issue_id": "STF-2026-0007",
+    "type": "STATUS_IN_PROGRESS",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:05.104963",
+    "_id": "notifications_27_9c929128"
+  },
+  {
+    "user_id": "users_6_c9ede682",
+    "title": "Issue Resolved! \ud83c\udf89",
+    "message": "Great news! Your issue STF-2026-0007 ('Damaged Footpath Slab Near Metro Pillar') has been resolved. Evidence photos have been uploaded for your review.",
+    "issue_id": "STF-2026-0007",
+    "type": "STATUS_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:05.203967",
+    "_id": "notifications_28_99e68bbb"
+  },
+  {
+    "user_id": "users_5_85733592",
+    "title": "Confirmed Issue Resolved! \ud83c\udf89",
+    "message": "The issue STF-2026-0007 you confirmed has been resolved by municipal authorities.",
+    "issue_id": "STF-2026-0007",
+    "type": "STATUS_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:05.237225",
+    "_id": "notifications_29_00fa86da"
+  },
+  {
+    "user_id": "users_1_3a242914",
+    "title": "Issue Resolved by Municipal Department",
+    "message": "Marcus Vance (Roads Dept) marked STF-2026-0007 as RESOLVED.",
+    "issue_id": "STF-2026-0007",
+    "type": "ISSUE_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:05.270442",
+    "_id": "notifications_30_a134f1bb"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "title": "Issue Resolved by Municipal Department",
+    "message": "Marcus Vance (Roads Dept) marked STF-2026-0007 as RESOLVED.",
+    "issue_id": "STF-2026-0007",
+    "type": "ISSUE_RESOLVED",
+    "is_read": false,
+    "created_at": "2026-11-01 13:29:05.303694",
+    "_id": "notifications_31_e1ab73fc"
+  }
+]

@@ -1,0 +1,507 @@
+[
+  {
+    "issue_id": "STF-2026-0001",
+    "title": "Severe Pothole causing traffic disruption",
+    "description": "Deep 1.5-foot crater right on the main intersection of 100ft Road. Two two-wheelers skidded yesterday. Urgent asphalt patch required.",
+    "category": "POTHOLE",
+    "reporter_id": "users_5_85733592",
+    "reporter_name": "John Doe",
+    "locality": "Indiranagar / Metro Hub",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.6408,
+        12.9784
+      ],
+      "address": "100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038"
+    },
+    "confirmation_count": 12,
+    "confirmed_by_users": [
+      "users_6_c9ede682",
+      "users_7_e1b6b353"
+    ],
+    "status": "ESCALATED",
+    "priority": "HIGH",
+    "assigned_department_id": "departments_1_e2d1443d",
+    "assigned_department_name": "Roads & Highway Maintenance",
+    "threshold_alert_sent": true,
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_5_85733592",
+        "updated_by_name": "John Doe",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-10-28 12:28:41.817859",
+        "remarks": "Issue reported by citizen with GPS location."
+      },
+      {
+        "previous_status": "REPORTED",
+        "new_status": "VERIFIED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-10-29 12:28:41.817859",
+        "remarks": "Inspected photo evidence. High risk on busy arterial road."
+      },
+      {
+        "previous_status": "VERIFIED",
+        "new_status": "ESCALATED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-10-30 12:28:41.817859",
+        "remarks": "Escalated to Roads Maintenance due to multiple citizen confirmations."
+      }
+    ],
+    "created_at": "2026-10-28 12:28:41.817859",
+    "updated_at": "2026-10-30 12:28:41.817859",
+    "_id": "issues_1_f6e4aed5"
+  },
+  {
+    "issue_id": "STF-2026-0002",
+    "title": "Open manhole near primary school entrance",
+    "description": "Concrete manhole cover broken and sunken. Extreme hazard for school children and pedestrians during evening hours.",
+    "category": "OPEN_MANHOLE",
+    "reporter_id": "users_6_c9ede682",
+    "reporter_name": "Sarah Smith",
+    "locality": "Koramangala / Downtown",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.62,
+        12.9352
+      ],
+      "address": "4th Block, 80 Feet Road, Koramangala, Bengaluru, Karnataka 560034"
+    },
+    "confirmation_count": 8,
+    "confirmed_by_users": [
+      "users_5_85733592"
+    ],
+    "status": "IN_PROGRESS",
+    "priority": "URGENT",
+    "assigned_department_id": "departments_3_528b5b05",
+    "assigned_department_name": "Water Supply & Sewerage",
+    "assigned_officer_or_contractor": "Apex Infrastructure Contracting Ltd",
+    "target_completion_date": "2026-11-03",
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_6_c9ede682",
+        "updated_by_name": "Sarah Smith",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-10-29 12:28:41.817859",
+        "remarks": "Reported open chamber hazard."
+      },
+      {
+        "previous_status": "REPORTED",
+        "new_status": "VERIFIED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-10-30 12:28:41.817859",
+        "remarks": "Verified. Critical safety hazard."
+      },
+      {
+        "previous_status": "VERIFIED",
+        "new_status": "ESCALATED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-10-30 12:28:41.817859",
+        "remarks": "Escalated to Water Supply & Sewerage board."
+      },
+      {
+        "previous_status": "ESCALATED",
+        "new_status": "ACKNOWLEDGED",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-10-31 12:28:41.817859",
+        "remarks": "Chamber replacement crew assigned."
+      },
+      {
+        "previous_status": "ACKNOWLEDGED",
+        "new_status": "IN_PROGRESS",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-10-31 22:28:41.817859",
+        "remarks": "Barricades erected and replacement cast-iron cover ordered."
+      }
+    ],
+    "created_at": "2026-10-29 12:28:41.817859",
+    "updated_at": "2026-10-31 22:28:41.817859",
+    "_id": "issues_2_9f4fe0b9"
+  },
+  {
+    "issue_id": "STF-2026-0003",
+    "title": "Streetlights non-functional along 200m residential lane",
+    "description": "Four consecutive street lamps have gone dark over the past week, creating unsafe visibility at night.",
+    "category": "BROKEN_STREETLIGHT",
+    "reporter_id": "users_7_e1b6b353",
+    "reporter_name": "Raj Patel",
+    "locality": "Whitefield / Tech Park",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.75,
+        12.9698
+      ],
+      "address": "ITPL Main Road, Pattandur Agrahara, Whitefield, Bengaluru 560066"
+    },
+    "confirmation_count": 5,
+    "confirmed_by_users": [
+      "users_5_85733592"
+    ],
+    "status": "VERIFIED",
+    "priority": "MEDIUM",
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_7_e1b6b353",
+        "updated_by_name": "Raj Patel",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-10-30 12:28:41.817859",
+        "remarks": "Reported dark street."
+      },
+      {
+        "previous_status": "REPORTED",
+        "new_status": "VERIFIED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-11-01 04:28:41.817859",
+        "remarks": "Verified with district electrical maintenance logs."
+      }
+    ],
+    "created_at": "2026-10-30 12:28:41.817859",
+    "updated_at": "2026-11-01 04:28:41.817859",
+    "_id": "issues_3_15f7cb9e"
+  },
+  {
+    "issue_id": "STF-2026-0004",
+    "title": "Large garbage heap cleared near marketplace",
+    "description": "Illegal dump pile blocking pedestrian passage near corner market.",
+    "category": "GARBAGE_ACCUMULATION",
+    "reporter_id": "users_5_85733592",
+    "reporter_name": "John Doe",
+    "locality": "Koramangala / Downtown",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.625,
+        12.932
+      ],
+      "address": "5th Block, Koramangala Commercial Complex, Bengaluru 560095"
+    },
+    "confirmation_count": 18,
+    "confirmed_by_users": [
+      "users_6_c9ede682",
+      "users_7_e1b6b353"
+    ],
+    "status": "RESOLVED",
+    "priority": "HIGH",
+    "assigned_department_id": "departments_4_075042c2",
+    "assigned_department_name": "Solid Waste & Sanitation",
+    "resolved_at": "2026-11-01 06:28:41.817859",
+    "resolved_by": "users_4_b9260e00",
+    "resolved_by_name": "Elena Rostova",
+    "resolution_remarks": "Compactor truck dispatched, entire garbage accumulation cleared, area disinfected with bleaching powder.",
+    "resolution_images": [],
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_5_85733592",
+        "updated_by_name": "John Doe",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-10-27 12:28:41.817859",
+        "remarks": "Reported accumulation."
+      },
+      {
+        "previous_status": "REPORTED",
+        "new_status": "VERIFIED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-10-28 12:28:41.817859",
+        "remarks": "Verified."
+      },
+      {
+        "previous_status": "VERIFIED",
+        "new_status": "ESCALATED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-10-29 12:28:41.817859",
+        "remarks": "Escalated to Sanitation."
+      },
+      {
+        "previous_status": "ESCALATED",
+        "new_status": "IN_PROGRESS",
+        "updated_by": "users_4_b9260e00",
+        "updated_by_name": "Elena Rostova",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-10-31 12:28:41.817859",
+        "remarks": "Sanitation crew en route."
+      },
+      {
+        "previous_status": "IN_PROGRESS",
+        "new_status": "RESOLVED",
+        "updated_by": "users_4_b9260e00",
+        "updated_by_name": "Elena Rostova",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 06:28:41.817859",
+        "remarks": "Resolved: Garbage cleared and disinfected."
+      }
+    ],
+    "created_at": "2026-10-27 12:28:41.817859",
+    "updated_at": "2026-11-01 06:28:41.817859",
+    "_id": "issues_4_259caba3"
+  },
+  {
+    "issue_id": "STF-2026-0005",
+    "title": "Fresh water main line leaking on sidewalk",
+    "description": "Continuous freshwater spray from fractured pipeline joint. Flooding sidewalk for 50 meters.",
+    "category": "WATER_LEAKAGE",
+    "reporter_id": "users_6_c9ede682",
+    "reporter_name": "Sarah Smith",
+    "locality": "Indiranagar / Metro Hub",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.643,
+        12.975
+      ],
+      "address": "12th Main Rd, Indiranagar, Bengaluru, Karnataka 560038"
+    },
+    "confirmation_count": 3,
+    "confirmed_by_users": [],
+    "status": "REPORTED",
+    "priority": "MEDIUM",
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_6_c9ede682",
+        "updated_by_name": "Sarah Smith",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-11-01 09:28:41.817859",
+        "remarks": "Fresh report awaiting review."
+      }
+    ],
+    "created_at": "2026-11-01 09:28:41.817859",
+    "updated_at": "2026-11-01 09:28:41.817859",
+    "_id": "issues_5_e688ff5d"
+  },
+  {
+    "issue_id": "STF-2026-0006",
+    "title": "Damaged Footpath Slab Near Metro Pillar",
+    "description": "Slab is broken in two pieces causing pedestrian tripping risk.",
+    "category": "DAMAGED_FOOTPATH",
+    "reporter_id": "users_6_c9ede682",
+    "reporter_name": "Sarah Smith",
+    "locality": "Indiranagar",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.645,
+        12.975
+      ],
+      "address": "CMH Road, Indiranagar, Bengaluru"
+    },
+    "confirmation_count": 1,
+    "confirmed_by_users": [
+      "users_5_85733592"
+    ],
+    "status": "RESOLVED",
+    "priority": "HIGH",
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_6_c9ede682",
+        "updated_by_name": "Sarah Smith",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-11-01 12:29:37.714594",
+        "remarks": "Issue reported by resident."
+      },
+      {
+        "previous_status": "REPORTED",
+        "new_status": "VERIFIED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-11-01 12:29:38.185769",
+        "remarks": "Verified by district field officer"
+      },
+      {
+        "previous_status": "VERIFIED",
+        "new_status": "ESCALATED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-11-01 12:29:38.248168",
+        "remarks": "Escalated to Roads & Highway Maintenance (HIGH Priority). Notes: Slab replacement needed quickly"
+      },
+      {
+        "previous_status": "ESCALATED",
+        "new_status": "ACKNOWLEDGED",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance (Roads Dept)",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 12:29:38.524657",
+        "remarks": "Acknowledged by roads maintenance team"
+      },
+      {
+        "previous_status": "ACKNOWLEDGED",
+        "new_status": "IN_PROGRESS",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance (Roads Dept)",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 12:29:38.614972",
+        "remarks": "Assigned to Metro Pavement Services Ltd. Target date: 2026-11-05. Repair materials allocated"
+      },
+      {
+        "previous_status": "IN_PROGRESS",
+        "new_status": "RESOLVED",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance (Roads Dept)",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 12:29:38.704423",
+        "remarks": "Resolved: Damaged paver slabs removed and replaced with new reinforced precast tiles."
+      }
+    ],
+    "created_at": "2026-11-01 12:29:37.714594",
+    "updated_at": "2026-11-01 12:29:38.704423",
+    "_id": "issues_6_76c06485",
+    "verified_by": "users_2_0603727f",
+    "verified_at": "2026-11-01 12:29:38.185769",
+    "admin_remarks": "Verified by district field officer",
+    "assigned_department_id": null,
+    "assigned_department_name": "Roads & Highway Maintenance",
+    "escalated_at": "2026-11-01 12:29:38.248168",
+    "escalation_notes": "Slab replacement needed quickly",
+    "acknowledged_by": "users_3_894dc0f5",
+    "acknowledged_by_name": "Marcus Vance (Roads Dept)",
+    "acknowledged_at": "2026-11-01 12:29:38.524657",
+    "assigned_officer_or_contractor": "Metro Pavement Services Ltd",
+    "target_completion_date": "2026-11-05",
+    "work_started_at": "2026-11-01 12:29:38.614972",
+    "resolved_at": "2026-11-01 12:29:38.704423",
+    "resolved_by": "users_3_894dc0f5",
+    "resolved_by_name": "Marcus Vance (Roads Dept)",
+    "resolution_remarks": "Damaged paver slabs removed and replaced with new reinforced precast tiles.",
+    "resolution_images": []
+  },
+  {
+    "issue_id": "STF-2026-0007",
+    "title": "Damaged Footpath Slab Near Metro Pillar",
+    "description": "Slab is broken in two pieces causing pedestrian tripping risk.",
+    "category": "DAMAGED_FOOTPATH",
+    "reporter_id": "users_6_c9ede682",
+    "reporter_name": "Sarah Smith",
+    "locality": "Indiranagar",
+    "images": [],
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.645,
+        12.975
+      ],
+      "address": "CMH Road, Indiranagar, Bengaluru"
+    },
+    "confirmation_count": 1,
+    "confirmed_by_users": [
+      "users_5_85733592"
+    ],
+    "status": "RESOLVED",
+    "priority": "HIGH",
+    "status_history": [
+      {
+        "previous_status": null,
+        "new_status": "REPORTED",
+        "updated_by": "users_6_c9ede682",
+        "updated_by_name": "Sarah Smith",
+        "updated_by_role": "RESIDENT",
+        "timestamp": "2026-11-01 13:29:03.845733",
+        "remarks": "Issue reported by resident."
+      },
+      {
+        "previous_status": "REPORTED",
+        "new_status": "VERIFIED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-11-01 13:29:04.519566",
+        "remarks": "Verified by district field officer"
+      },
+      {
+        "previous_status": "VERIFIED",
+        "new_status": "ESCALATED",
+        "updated_by": "users_2_0603727f",
+        "updated_by_name": "District Admin Officer",
+        "updated_by_role": "ADMIN",
+        "timestamp": "2026-11-01 13:29:04.616266",
+        "remarks": "Escalated to Roads & Highway Maintenance (HIGH Priority). Notes: Slab replacement needed quickly"
+      },
+      {
+        "previous_status": "ESCALATED",
+        "new_status": "ACKNOWLEDGED",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance (Roads Dept)",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 13:29:04.958116",
+        "remarks": "Acknowledged by roads maintenance team"
+      },
+      {
+        "previous_status": "ACKNOWLEDGED",
+        "new_status": "IN_PROGRESS",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance (Roads Dept)",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 13:29:05.058435",
+        "remarks": "Assigned to Metro Pavement Services Ltd. Target date: 2026-11-05. Repair materials allocated"
+      },
+      {
+        "previous_status": "IN_PROGRESS",
+        "new_status": "RESOLVED",
+        "updated_by": "users_3_894dc0f5",
+        "updated_by_name": "Marcus Vance (Roads Dept)",
+        "updated_by_role": "MUNICIPAL_AUTHORITY",
+        "timestamp": "2026-11-01 13:29:05.170844",
+        "remarks": "Resolved: Damaged paver slabs removed and replaced with new reinforced precast tiles."
+      }
+    ],
+    "created_at": "2026-11-01 13:29:03.845733",
+    "updated_at": "2026-11-01 13:29:05.170844",
+    "_id": "issues_7_76442f52",
+    "verified_by": "users_2_0603727f",
+    "verified_at": "2026-11-01 13:29:04.519566",
+    "admin_remarks": "Verified by district field officer",
+    "assigned_department_id": null,
+    "assigned_department_name": "Roads & Highway Maintenance",
+    "escalated_at": "2026-11-01 13:29:04.616266",
+    "escalation_notes": "Slab replacement needed quickly",
+    "acknowledged_by": "users_3_894dc0f5",
+    "acknowledged_by_name": "Marcus Vance (Roads Dept)",
+    "acknowledged_at": "2026-11-01 13:29:04.958116",
+    "assigned_officer_or_contractor": "Metro Pavement Services Ltd",
+    "target_completion_date": "2026-11-05",
+    "work_started_at": "2026-11-01 13:29:05.058435",
+    "resolved_at": "2026-11-01 13:29:05.170844",
+    "resolved_by": "users_3_894dc0f5",
+    "resolved_by_name": "Marcus Vance (Roads Dept)",
+    "resolution_remarks": "Damaged paver slabs removed and replaced with new reinforced precast tiles.",
+    "resolution_images": []
+  }
+]

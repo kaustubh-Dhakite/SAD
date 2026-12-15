@@ -1,0 +1,11 @@
+[
+  {
+    "name": "general",
+    "duplicate_radius_meters": 50,
+    "confirmation_threshold": 10,
+    "nearby_radius_meters": 5000,
+    "email_alerts_enabled": false,
+    "updated_at": "2026-11-01 12:28:41.817859",
+    "_id": "system_settings_1_a65e7887"
+  }
+]

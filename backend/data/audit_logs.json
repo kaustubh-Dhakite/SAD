@@ -1,0 +1,150 @@
+[
+  {
+    "user_id": "users_2_0603727f",
+    "user_name": "District Admin Officer",
+    "role": "ADMIN",
+    "action": "VERIFY_ISSUE",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0006",
+    "details": {
+      "remarks": "Verified by district field officer"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 12:29:38.189066",
+    "_id": "audit_logs_1_7cd76bd3"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "user_name": "District Admin Officer",
+    "role": "ADMIN",
+    "action": "ESCALATE_ISSUE",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0006",
+    "details": {
+      "department": "Roads & Highway Maintenance",
+      "priority": "HIGH",
+      "notes": "Slab replacement needed quickly"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 12:29:38.253963",
+    "_id": "audit_logs_2_d6cb0ea0"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "user_name": "Marcus Vance (Roads Dept)",
+    "role": "MUNICIPAL_AUTHORITY",
+    "action": "ACKNOWLEDGE_COMPLAINT",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0006",
+    "details": {
+      "remarks": "Acknowledged by roads maintenance team"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 12:29:38.527043",
+    "_id": "audit_logs_3_d5a60e91"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "user_name": "Marcus Vance (Roads Dept)",
+    "role": "MUNICIPAL_AUTHORITY",
+    "action": "ASSIGN_STAFF",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0006",
+    "details": {
+      "assignee": "Metro Pavement Services Ltd",
+      "target_date": "2026-11-05"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 12:29:38.621296",
+    "_id": "audit_logs_4_33a6941e"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "user_name": "Marcus Vance (Roads Dept)",
+    "role": "MUNICIPAL_AUTHORITY",
+    "action": "RESOLVE_COMPLAINT",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0006",
+    "details": {
+      "remarks": "Damaged paver slabs removed and replaced with new reinforced precast tiles.",
+      "images_count": 0
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 12:29:38.709992",
+    "_id": "audit_logs_5_815c6b47"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "user_name": "District Admin Officer",
+    "role": "ADMIN",
+    "action": "VERIFY_ISSUE",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0007",
+    "details": {
+      "remarks": "Verified by district field officer"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 13:29:04.522323",
+    "_id": "audit_logs_6_6de9c681"
+  },
+  {
+    "user_id": "users_2_0603727f",
+    "user_name": "District Admin Officer",
+    "role": "ADMIN",
+    "action": "ESCALATE_ISSUE",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0007",
+    "details": {
+      "department": "Roads & Highway Maintenance",
+      "priority": "HIGH",
+      "notes": "Slab replacement needed quickly"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 13:29:04.652563",
+    "_id": "audit_logs_7_051fa5ca"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "user_name": "Marcus Vance (Roads Dept)",
+    "role": "MUNICIPAL_AUTHORITY",
+    "action": "ACKNOWLEDGE_COMPLAINT",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0007",
+    "details": {
+      "remarks": "Acknowledged by roads maintenance team"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 13:29:04.966263",
+    "_id": "audit_logs_8_037f815f"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "user_name": "Marcus Vance (Roads Dept)",
+    "role": "MUNICIPAL_AUTHORITY",
+    "action": "ASSIGN_STAFF",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0007",
+    "details": {
+      "assignee": "Metro Pavement Services Ltd",
+      "target_date": "2026-11-05"
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 13:29:05.069292",
+    "_id": "audit_logs_9_4275b83e"
+  },
+  {
+    "user_id": "users_3_894dc0f5",
+    "user_name": "Marcus Vance (Roads Dept)",
+    "role": "MUNICIPAL_AUTHORITY",
+    "action": "RESOLVE_COMPLAINT",
+    "target_type": "ISSUE",
+    "target_id": "STF-2026-0007",
+    "details": {
+      "remarks": "Damaged paver slabs removed and replaced with new reinforced precast tiles.",
+      "images_count": 0
+    },
+    "ip_address": "127.0.0.1",
+    "timestamp": "2026-11-01 13:29:05.176020",
+    "_id": "audit_logs_10_fcc501ec"
+  }
+]

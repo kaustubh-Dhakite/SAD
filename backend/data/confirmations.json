@@ -1,0 +1,30 @@
+[
+  {
+    "resident_id": "users_6_c9ede682",
+    "resident_name": "Sarah Smith",
+    "issue_id": "STF-2026-0001",
+    "confirmed_at": "2026-10-29 12:28:41.817859",
+    "_id": "confirmations_1_058273c4"
+  },
+  {
+    "resident_id": "users_7_e1b6b353",
+    "resident_name": "Raj Patel",
+    "issue_id": "STF-2026-0001",
+    "confirmed_at": "2026-10-30 12:28:41.817859",
+    "_id": "confirmations_2_ca68b26f"
+  },
+  {
+    "resident_id": "users_5_85733592",
+    "resident_name": "John Doe",
+    "issue_id": "STF-2026-0006",
+    "confirmed_at": "2026-11-01 12:29:37.987721",
+    "_id": "confirmations_3_7c20c68a"
+  },
+  {
+    "resident_id": "users_5_85733592",
+    "resident_name": "John Doe",
+    "issue_id": "STF-2026-0007",
+    "confirmed_at": "2026-11-01 13:29:04.281202",
+    "_id": "confirmations_4_cbb2bdb5"
+  }
+]
